@@ -1,0 +1,1 @@
+from .config import TEMPLATE_DIR

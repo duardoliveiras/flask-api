@@ -1,0 +1,1 @@
+from .pages_routes import pages_bp
